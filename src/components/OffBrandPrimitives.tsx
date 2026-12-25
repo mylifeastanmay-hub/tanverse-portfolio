@@ -44,7 +44,7 @@ export function ArrowGlyph({ diagonal = false, className = '' }: ArrowIconProps)
   );
 }
 
-export function PlusMark({ light = true, size = 30, className = '' }: { light?: boolean; size?: number; className?: string }) {
+export function PlusMark({ light = true, size = 28, className = '' }: { light?: boolean; size?: number; className?: string }) {
   return (
     <svg
       width={size}
@@ -92,7 +92,7 @@ export function SmallCapsule({
   diagonal = false,
   className = '',
 }: CapsuleProps) {
-  const baseClass = `ob-roll-trigger ob-focus inline-flex items-center justify-center gap-[7.6px] h-[42px] min-w-[171px] px-5 bg-[#e5e4e0] text-[#1d1d1d] border border-[rgba(111,111,111,0.2)] rounded-[95.2px] ob-label whitespace-nowrap cursor-pointer transition-colors duration-200 hover:bg-[#f1f0ec] ${className}`;
+  const baseClass = `ob-roll-trigger ob-glass-canvas ob-focus inline-flex items-center justify-center gap-[7.6px] h-[42px] min-w-[152px] sm:min-w-[171px] px-5 text-[#1d1d1d] rounded-[95.2px] ob-label whitespace-nowrap cursor-pointer transition-colors duration-200 hover:bg-[#f1f0ec]/85 ${className}`;
 
   const content = (
     <>
@@ -128,12 +128,12 @@ export function ClosingCapsule({
   onClick,
   className = '',
 }: CapsuleProps) {
-  const baseClass = `ob-roll-trigger ob-focus inline-flex items-center justify-center gap-3 w-full max-w-[305px] h-[64px] sm:h-[75px] px-7 bg-[#e5e4e0] text-[#1d1d1d] border border-[rgba(111,111,111,0.2)] rounded-full ob-action-large whitespace-nowrap cursor-pointer transition-colors duration-200 hover:bg-[#f1f0ec] ${className}`;
+  const baseClass = `ob-roll-trigger ob-glass-canvas ob-focus inline-flex items-center justify-center gap-3 w-full max-w-[305px] h-[58px] sm:h-[75px] px-6 sm:px-7 text-[#1d1d1d] rounded-full ob-action-large whitespace-nowrap cursor-pointer transition-colors duration-200 hover:bg-[#f1f0ec]/85 ${className}`;
 
   const content = (
     <>
       <RollingLabel text={label} />
-      <ArrowGlyph className="w-[18px] h-[16px]" />
+      <ArrowGlyph className="w-[16px] h-[14px] sm:w-[18px] sm:h-[16px]" />
     </>
   );
 
@@ -192,7 +192,7 @@ export function ArrowTextLink({
 export function OutlineLabel({ children, className = '' }: { children: React.ReactNode; className?: string }) {
   return (
     <span
-      className={`inline-flex items-center border border-[#1d1d1d] rounded-[6.5px] px-[6.1px] py-[3px] ob-eyebrow text-[#1d1d1d] whitespace-nowrap ${className}`}
+      className={`inline-flex items-center border border-[#1d1d1d]/85 rounded-[6.5px] px-[7px] py-[4px] ob-eyebrow text-[#1d1d1d] whitespace-nowrap bg-white/30 backdrop-blur-sm ${className}`}
     >
       {children}
     </span>

@@ -80,27 +80,27 @@ export default function ContactDrawer({ isOpen, onClose }: ContactDrawerProps) {
   return (
     <AnimatePresence>
       {isOpen && (
-        <div className="fixed inset-0 z-[1100] flex items-center justify-center p-[19px]">
+        <div className="fixed inset-0 z-[1100] flex items-center justify-center p-[var(--gutter)]">
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.25 }}
             onClick={onClose}
-            className="absolute inset-0 bg-[#1d1d1d]/35"
+            className="absolute inset-0 bg-[#1d1d1d]/30 backdrop-blur-sm"
           />
 
           <motion.div
             role="dialog"
             aria-modal="true"
             aria-labelledby="contact-drawer-title"
-            initial={{ opacity: 0, y: 24 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: 16 }}
-            transition={{ duration: 0.4, ease: [0.165, 0.84, 0.44, 1] }}
-            className="relative z-10 w-full max-w-[760px] max-h-[90vh] overflow-y-auto bg-[#f1f0ec] border border-[rgba(111,111,111,0.2)] rounded-[9.5px] p-5 sm:p-[30.5px]"
+            initial={{ opacity: 0, y: 28, rotateX: 4 }}
+            animate={{ opacity: 1, y: 0, rotateX: 0 }}
+            exit={{ opacity: 0, y: 18 }}
+            transition={{ duration: 0.42, ease: [0.165, 0.84, 0.44, 1] }}
+            className="ob-glass-modal relative z-10 w-full max-w-[760px] max-h-[88svh] overflow-y-auto rounded-[9.5px] p-4 sm:p-[30.5px]"
           >
-            <div className="flex items-start justify-between gap-4 pb-5 border-b border-[rgba(111,111,111,0.2)]">
+            <div className="flex items-start justify-between gap-4 pb-4 sm:pb-5 border-b border-[rgba(111,111,111,0.2)]">
               <div>
                 <span className="ob-eyebrow text-[#1d1d1d]/60 block mb-2">Start a conversation</span>
                 <h3 id="contact-drawer-title" className="ob-scroll-statement text-[#1d1d1d]">
@@ -112,7 +112,7 @@ export default function ContactDrawer({ isOpen, onClose }: ContactDrawerProps) {
                 type="button"
                 onClick={onClose}
                 aria-label="Close contact dialog"
-                className="ob-focus w-10 h-10 rounded-[9.5px] border border-[rgba(111,111,111,0.2)] bg-[#e5e4e0] text-[#1d1d1d] flex items-center justify-center cursor-pointer transition-colors hover:bg-white shrink-0"
+                className="ob-focus ob-glass-canvas w-10 h-10 rounded-[9.5px] text-[#1d1d1d] flex items-center justify-center cursor-pointer transition-colors hover:bg-white shrink-0"
               >
                 <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
                   <path d="M3 3L13 13M13 3L3 13" stroke="#1d1d1d" strokeWidth="1.4" />
@@ -120,18 +120,18 @@ export default function ContactDrawer({ isOpen, onClose }: ContactDrawerProps) {
               </button>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-12 gap-8 pt-6">
+            <div className="grid grid-cols-1 md:grid-cols-12 gap-6 sm:gap-8 pt-6">
               <div className="md:col-span-5 flex flex-col justify-between gap-6">
                 <div className="space-y-4">
                   <p className="ob-body text-[#1d1d1d]/85">
                     Open to engineering internships, product collaborations, and building real-world AI or full-stack software.
                   </p>
-                  <div className="pt-2 space-y-2">
+                  <div className="pt-1 space-y-2">
                     <span className="ob-micro text-[#1d1d1d]/55 block">Direct email</span>
                     <button
                       type="button"
                       onClick={handleCopyEmail}
-                      className="ob-focus text-left ob-body text-[#1d1d1d] underline underline-offset-4 cursor-pointer"
+                      className="ob-focus text-left ob-body text-[#1d1d1d] underline underline-offset-4 cursor-pointer break-all"
                     >
                       {CONTACT_DETAILS.directEmail}
                     </button>
@@ -139,7 +139,7 @@ export default function ContactDrawer({ isOpen, onClose }: ContactDrawerProps) {
                       {copied ? 'Copied to clipboard' : 'Click to copy'}
                     </span>
                   </div>
-                  <div className="pt-2 space-y-1">
+                  <div className="pt-1 space-y-1">
                     <span className="ob-micro text-[#1d1d1d]/55 block">Base</span>
                     <p className="ob-body text-[#1d1d1d]">{CONTACT_DETAILS.location}</p>
                   </div>
@@ -154,7 +154,7 @@ export default function ContactDrawer({ isOpen, onClose }: ContactDrawerProps) {
 
               <div className="md:col-span-7">
                 {sent ? (
-                  <div className="py-10 flex flex-col items-start gap-5 border-t md:border-t-0 md:border-l border-[rgba(111,111,111,0.2)] md:pl-8">
+                  <div className="py-10 flex flex-col items-start gap-5 border-t md:border-t-0 md:border-l border-[rgba(111,111,111,0.2)] pt-6 md:pt-0 md:pl-8">
                     <span className="ob-eyebrow text-[#1d1d1d]">Message ready</span>
                     <p className="ob-body-large text-[#1d1d1d]/85">
                       Thanks for reaching out. Your note has been routed to {CONTACT_DETAILS.directEmail}.
@@ -164,9 +164,9 @@ export default function ContactDrawer({ isOpen, onClose }: ContactDrawerProps) {
                 ) : (
                   <form
                     onSubmit={handleSubmit}
-                    className="flex flex-col gap-5 border-t md:border-t-0 md:border-l border-[rgba(111,111,111,0.2)] pt-6 md:pt-0 md:pl-8"
+                    className="flex flex-col gap-4 border-t md:border-t-0 md:border-l border-[rgba(111,111,111,0.2)] pt-6 md:pt-0 md:pl-8"
                   >
-                    <label className="flex flex-col gap-2">
+                    <label className="flex flex-col gap-1.5">
                       <span className="ob-micro text-[#1d1d1d]/65">Name</span>
                       <input
                         type="text"
@@ -174,10 +174,10 @@ export default function ContactDrawer({ isOpen, onClose }: ContactDrawerProps) {
                         value={name}
                         onChange={(e) => setName(e.target.value)}
                         placeholder="Your name"
-                        className="ob-focus w-full bg-[#e5e4e0] border border-[rgba(111,111,111,0.2)] rounded-[6.5px] px-3.5 py-2.5 ob-body text-[#1d1d1d] placeholder:text-[#1d1d1d]/40"
+                        className="ob-focus w-full bg-white/55 border border-[rgba(111,111,111,0.2)] rounded-[6.5px] px-3.5 py-2.5 ob-body text-[#1d1d1d] placeholder:text-[#1d1d1d]/40"
                       />
                     </label>
-                    <label className="flex flex-col gap-2">
+                    <label className="flex flex-col gap-1.5">
                       <span className="ob-micro text-[#1d1d1d]/65">Email</span>
                       <input
                         type="email"
@@ -185,10 +185,10 @@ export default function ContactDrawer({ isOpen, onClose }: ContactDrawerProps) {
                         value={email}
                         onChange={(e) => setEmail(e.target.value)}
                         placeholder="you@company.com"
-                        className="ob-focus w-full bg-[#e5e4e0] border border-[rgba(111,111,111,0.2)] rounded-[6.5px] px-3.5 py-2.5 ob-body text-[#1d1d1d] placeholder:text-[#1d1d1d]/40"
+                        className="ob-focus w-full bg-white/55 border border-[rgba(111,111,111,0.2)] rounded-[6.5px] px-3.5 py-2.5 ob-body text-[#1d1d1d] placeholder:text-[#1d1d1d]/40"
                       />
                     </label>
-                    <label className="flex flex-col gap-2">
+                    <label className="flex flex-col gap-1.5">
                       <span className="ob-micro text-[#1d1d1d]/65">Message</span>
                       <textarea
                         rows={4}
@@ -196,7 +196,7 @@ export default function ContactDrawer({ isOpen, onClose }: ContactDrawerProps) {
                         value={message}
                         onChange={(e) => setMessage(e.target.value)}
                         placeholder="Tell me what we are building..."
-                        className="ob-focus w-full bg-[#e5e4e0] border border-[rgba(111,111,111,0.2)] rounded-[6.5px] px-3.5 py-2.5 ob-body text-[#1d1d1d] placeholder:text-[#1d1d1d]/40 resize-none"
+                        className="ob-focus w-full bg-white/55 border border-[rgba(111,111,111,0.2)] rounded-[6.5px] px-3.5 py-2.5 ob-body text-[#1d1d1d] placeholder:text-[#1d1d1d]/40 resize-none"
                       />
                     </label>
 

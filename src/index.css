@@ -13,7 +13,8 @@
   --color-orbit: #bfbebe;
   --color-ink: #1d1d1d;
 
-  --gutter: 19px;
+  /* Unified responsive rail shared by FixedNav, every section, and footer */
+  --gutter: clamp(16px, 2.2vw, 19px);
   --radius-media: 9.5px;
   --radius-label: 6.5px;
   --radius-capsule: 95.2px;
@@ -56,49 +57,106 @@ body {
 }
 
 /* =========================================================
-   OFF+BRAND Typography Recipes (Ataero Retina OB Edition / Inter 400)
+   Unified Alignment Container (matches FixedNav & 12-col Grid)
+   ========================================================= */
+.ob-shell {
+  width: 100%;
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--gutter);
+  padding-right: var(--gutter);
+}
+
+/* =========================================================
+   Warm OFF+BRAND Frosted Glassmorphism Surfaces
+   (refracts the gliding pastel 3D orb behind every panel)
+   ========================================================= */
+.ob-glass {
+  background: rgba(241, 240, 236, 0.62);
+  backdrop-filter: blur(22px) saturate(160%);
+  -webkit-backdrop-filter: blur(22px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.66);
+  box-shadow:
+    0 0 0 1px rgba(111, 111, 111, 0.16),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8),
+    0 12px 36px rgba(29, 29, 29, 0.05);
+}
+
+.ob-glass-canvas {
+  background: rgba(229, 228, 224, 0.64);
+  backdrop-filter: blur(18px) saturate(155%);
+  -webkit-backdrop-filter: blur(18px) saturate(155%);
+  border: 1px solid rgba(255, 255, 255, 0.58);
+  box-shadow:
+    0 0 0 1px rgba(111, 111, 111, 0.16),
+    inset 0 1px 0 rgba(255, 255, 255, 0.74);
+}
+
+.ob-glass-dark {
+  background: rgba(16, 16, 20, 0.44);
+  backdrop-filter: blur(16px) saturate(145%);
+  -webkit-backdrop-filter: blur(16px) saturate(145%);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18);
+}
+
+/* Modal-strength frosted glass for crisp readability over dense artwork */
+.ob-glass-modal {
+  background: rgba(241, 240, 236, 0.86);
+  backdrop-filter: blur(28px) saturate(165%);
+  -webkit-backdrop-filter: blur(28px) saturate(165%);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  box-shadow:
+    0 0 0 1px rgba(111, 111, 111, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.88),
+    0 24px 64px rgba(29, 29, 29, 0.14);
+}
+
+/* =========================================================
+   OFF+BRAND Typography Recipes (Fluid for 360px -> 1440px+)
    ========================================================= */
 .ob-display {
   font-weight: 400;
-  font-size: clamp(2.55rem, 7.145vw, 102.9px);
-  line-height: 1;
-  letter-spacing: 0;
+  font-size: clamp(2.15rem, 6.95vw, 102.9px);
+  line-height: 0.98;
+  letter-spacing: -0.01em;
   text-transform: uppercase;
 }
 
 .ob-manifesto {
   font-weight: 400;
-  font-size: clamp(1.95rem, 5.29vw, 76.2px);
-  line-height: 1;
-  letter-spacing: 0;
+  font-size: clamp(1.75rem, 5.15vw, 76.2px);
+  line-height: 1.02;
+  letter-spacing: -0.008em;
   text-transform: uppercase;
 }
 
 .ob-scroll-statement {
   font-weight: 400;
-  font-size: clamp(1.5rem, 3.17vw, 45.7px);
-  line-height: 1;
-  letter-spacing: 0;
+  font-size: clamp(1.4rem, 3.1vw, 45.7px);
+  line-height: 1.04;
+  letter-spacing: -0.005em;
   text-transform: uppercase;
 }
 
 .ob-identity {
   font-weight: 400;
-  font-size: clamp(1.3rem, 2.12vw, 30.5px);
-  line-height: 1.4;
-  letter-spacing: 0;
+  font-size: clamp(1.15rem, 1.8vw, 24px);
+  line-height: 1;
+  letter-spacing: 0.02em;
 }
 
 .ob-closing-identity {
   font-weight: 400;
-  font-size: clamp(2.5rem, 4.87vw, 70.1px);
-  line-height: 0.8;
-  letter-spacing: 0;
+  font-size: clamp(2.15rem, 4.8vw, 70.1px);
+  line-height: 0.82;
+  letter-spacing: -0.01em;
 }
 
 .ob-action-large {
   font-weight: 400;
-  font-size: clamp(1.05rem, 1.69vw, 24.4px);
+  font-size: clamp(1rem, 1.65vw, 24.4px);
   line-height: 1;
   letter-spacing: 0;
   text-transform: uppercase;
@@ -106,15 +164,15 @@ body {
 
 .ob-capability-title {
   font-weight: 400;
-  font-size: clamp(1.35rem, 2.38vw, 34.3px);
-  line-height: 1.3;
+  font-size: clamp(1.2rem, 2.3vw, 34.3px);
+  line-height: 1.25;
   letter-spacing: 0;
   text-transform: uppercase;
 }
 
 .ob-eyebrow {
   font-weight: 400;
-  font-size: 15.2px;
+  font-size: clamp(12.5px, 1.05vw, 15.2px);
   line-height: 1;
   letter-spacing: 0.05em;
   text-transform: uppercase;
@@ -122,7 +180,7 @@ body {
 
 .ob-label {
   font-weight: 400;
-  font-size: 15.2px;
+  font-size: clamp(12.5px, 1.05vw, 15.2px);
   line-height: 1;
   letter-spacing: 0;
   text-transform: uppercase;
@@ -131,28 +189,28 @@ body {
 .ob-body {
   font-weight: 400;
   font-size: clamp(14.5px, 1.0582vw, 16px);
-  line-height: 1.4;
+  line-height: 1.45;
   letter-spacing: 0;
 }
 
 .ob-body-tracked {
   font-weight: 400;
-  font-size: 15.2px;
-  line-height: 1.4;
+  font-size: clamp(14.5px, 1.05vw, 15.2px);
+  line-height: 1.45;
   letter-spacing: 0.013em;
 }
 
 .ob-body-large {
   font-weight: 400;
-  font-size: clamp(16px, 1.27vw, 18.3px);
+  font-size: clamp(15.5px, 1.25vw, 18.3px);
   line-height: 1.5;
   letter-spacing: 0.011em;
 }
 
 .ob-caption {
   font-weight: 400;
-  font-size: 15.2px;
-  line-height: 1.4;
+  font-size: clamp(14px, 1.05vw, 15.2px);
+  line-height: 1.35;
   letter-spacing: 0;
   text-transform: uppercase;
 }
@@ -160,8 +218,8 @@ body {
 .ob-micro {
   font-weight: 400;
   font-size: 11.4px;
-  line-height: 1;
-  letter-spacing: 0.017em;
+  line-height: 1.15;
+  letter-spacing: 0.025em;
   text-transform: uppercase;
 }
 
@@ -172,8 +230,8 @@ body {
   position: relative;
   display: inline-flex;
   overflow: hidden;
-  line-height: 1.08;
-  height: 1.08em;
+  line-height: 1.1;
+  height: 1.1em;
 }
 
 .ob-roll-inner {
@@ -227,14 +285,14 @@ body {
 }
 
 /* =========================================================
-   Pearlescent Orb Motion (blur strictly inside circular mask)
+   3D Orbital Stage & Pearlescent Orb Gliding Motion
    ========================================================= */
 @keyframes orbFloat {
   0%, 100% {
     transform: translate3d(0, 0, 0) scale(1);
   }
   50% {
-    transform: translate3d(0, -10px, 0) scale(1.018);
+    transform: translate3d(0, -12px, 0) scale(1.022);
   }
 }
 
@@ -243,7 +301,7 @@ body {
     transform: translate3d(0, 0, 0) rotate(0deg);
   }
   50% {
-    transform: translate3d(14px, -12px, 0) rotate(12deg);
+    transform: translate3d(18px, -14px, 0) rotate(14deg);
   }
 }
 
@@ -252,20 +310,59 @@ body {
     transform: translate3d(0, 0, 0) rotate(0deg);
   }
   50% {
-    transform: translate3d(-12px, 14px, 0) rotate(-10deg);
+    transform: translate3d(-14px, 16px, 0) rotate(-12deg);
+  }
+}
+
+@keyframes obOrbitSpinA {
+  from {
+    transform: rotateX(64deg) rotateY(-12deg) rotateZ(0deg);
+  }
+  to {
+    transform: rotateX(64deg) rotateY(-12deg) rotateZ(360deg);
+  }
+}
+
+@keyframes obOrbitSpinB {
+  from {
+    transform: rotateX(-52deg) rotateY(18deg) rotateZ(360deg);
+  }
+  to {
+    transform: rotateX(-52deg) rotateY(18deg) rotateZ(0deg);
+  }
+}
+
+@keyframes obOrbitFlat {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
   }
 }
 
 .ob-orb-shell {
-  animation: orbFloat 11s ease-in-out infinite;
+  animation: orbFloat 10s ease-in-out infinite;
 }
 
 .ob-orb-layer-a {
-  animation: orbShiftA 14s ease-in-out infinite;
+  animation: orbShiftA 13s ease-in-out infinite;
 }
 
 .ob-orb-layer-b {
-  animation: orbShiftB 17s ease-in-out infinite;
+  animation: orbShiftB 16s ease-in-out infinite;
+}
+
+.ob-orbit-3d-a {
+  animation: obOrbitSpinA 38s linear infinite;
+}
+
+.ob-orbit-3d-b {
+  animation: obOrbitSpinB 46s linear infinite;
+}
+
+.ob-orbit-flat {
+  animation: obOrbitFlat 68s linear infinite;
 }
 
 /* Immersive Colour Declaration slow drift */
@@ -291,13 +388,13 @@ body {
 
 /* Work Gallery Tile Hover */
 .ob-tile-media {
-  transform: scale(1.05);
+  transform: scale(1.045);
   transition: transform 0.6s var(--ease-ob);
 }
 
 .ob-tile:hover .ob-tile-media,
 .ob-tile:focus-visible .ob-tile-media {
-  transform: scale(1.0);
+  transform: scale(1);
 }
 
 /* Reduced Motion Respect */
@@ -305,6 +402,9 @@ body {
   .ob-orb-shell,
   .ob-orb-layer-a,
   .ob-orb-layer-b,
+  .ob-orbit-3d-a,
+  .ob-orbit-3d-b,
+  .ob-orbit-flat,
   .ob-immersive-bg {
     animation: none;
   }

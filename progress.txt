@@ -132,3 +132,10 @@
 - Removed Amazon ML Summer School and NPTEL / IIT certifications completely from UI, server/db.js defaults, index.html, and README.md.
 - Remediated CodeRabbit major finding in server/db.js: scoped legacy certificate deletion specifically to Amazon ML Summer School / Amazon Science and NPTEL so unrelated future AWS certs are never deleted.
 - Note on CodeRabbit unverified findings: public gallery intentionally renders strictly curated src/data/portfolioData.ts so stale remote CMS entries cannot re-introduce removed projects or excluded certificates.
+
+[2026-12-26] Phase 10 (3D Gliding Effects, Frosted Glassmorphism & Mobile/Laptop Edge Alignment):
+- Created OrbitalGlidingStage.tsx (persistent fixed 3D orb & 3 tilted orbital rings gliding smoothly with scroll + fine-pointer tilt + ambient pastel aura behind frosted glass).
+- Created Gliding3DCard.tsx (3D scroll-in glide + desktop/laptop cursor tilt + moving glass specular sheen, disabled on touch devices).
+- Upgraded FixedNav, OffBrandPrimitives, ProjectCaseDrawer, ContactDrawer, Capability Constellation, Capability Stack, Proof Ledger, and Project Tile caption bars to warm OFF+BRAND frosted glassmorphism (.ob-glass / .ob-glass-canvas / .ob-glass-dark / .ob-glass-modal).
+- Unified all edges to .ob-shell (max-w-1440px, var(--gutter)) and fixed mobile gallery order to sequential 01 -> 06 while preserving staggered 2-column layout on sm+.
+- Removed obsolete PearlescentOrb.tsx.
