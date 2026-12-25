@@ -122,12 +122,12 @@ export default function ProjectArtwork({ artworkKey, className = '' }: { artwork
             />
 
             {/* Bottom Wide Sparkline Panel */}
-            <rect x="34" y="274" width="386" height="92" rx="8" fill="#161B22" stroke="#30363D" strokeWidth="1.2" />
-            <text x="52" y="299" fill="#8B949E" fontFamily="monospace" fontSize="9" letterSpacing="2">
+            <rect x="34" y="256" width="386" height="80" rx="8" fill="#161B22" stroke="#30363D" strokeWidth="1.2" />
+            <text x="52" y="279" fill="#8B949E" fontFamily="monospace" fontSize="9" letterSpacing="2">
               [CREDIT_CARD_1] · [AADHAAR_1] · [API_KEY_1] — REDACTED
             </text>
             <polyline
-              points="52,344 86,336 122,340 158,322 194,328 232,316 268,320 304,310 340,315 378,308 402,312"
+              points="52,320 86,312 122,316 158,298 194,304 232,292 268,296 304,286 340,291 378,284 402,288"
               fill="none"
               stroke="#2DD4BF"
               strokeWidth="2"
@@ -173,14 +173,14 @@ export default function ProjectArtwork({ artworkKey, className = '' }: { artwork
               })}
             </g>
             {/* Terminal Readout Strip */}
-            <rect x="36" y="274" width="383" height="82" rx="6" fill="#141414" stroke="#262626" strokeWidth="1.2" />
-            <text x="54" y="302" fill="#00FF87" fontFamily="monospace" fontSize="11">
+            <rect x="36" y="250" width="383" height="82" rx="6" fill="#141414" stroke="#262626" strokeWidth="1.2" />
+            <text x="54" y="278" fill="#00FF87" fontFamily="monospace" fontSize="11">
               $ sentinel_core_v3.pte --int8 --offline
             </text>
-            <text x="54" y="324" fill="#A1A1AA" fontFamily="monospace" fontSize="10">
+            <text x="54" y="300" fill="#A1A1AA" fontFamily="monospace" fontSize="10">
               LATENCY: 2.84ms · SIZE: 155 KB · EGRESS: 0 KB
             </text>
-            <text x="54" y="344" fill="#FF4365" fontFamily="monospace" fontSize="10">
+            <text x="54" y="320" fill="#FF4365" fontFamily="monospace" fontSize="10">
               ! COERCION SIGNAL DETECTED [98.4% CONF]
             </text>
             <text x="36" y="48" fill="#00FF87" fontFamily="monospace" fontSize="11" letterSpacing="2">
@@ -210,14 +210,14 @@ export default function ProjectArtwork({ artworkKey, className = '' }: { artwork
               const col = idx % 4;
               const row = Math.floor(idx / 4);
               const x = 34 + col * 99;
-              const y = 76 + row * 74;
+              const y = 66 + row * 64;
               return (
                 <g key={idx}>
                   <rect
                     x={x}
                     y={y}
                     width="89"
-                    height="64"
+                    height="56"
                     rx="6"
                     fill={color === '#DC2626' ? '#FEE2E2' : color === '#E4E8EC' ? '#FFFFFF' : color}
                     fillOpacity={color === '#0E9F6E' ? 0.88 : color === '#5BD0A4' ? 0.65 : 1}
@@ -226,7 +226,7 @@ export default function ProjectArtwork({ artworkKey, className = '' }: { artwork
                   />
                   <text
                     x={x + 12}
-                    y={y + 24}
+                    y={y + 22}
                     fontFamily="monospace"
                     fontSize="10"
                     fill={color === '#0E9F6E' ? '#FFFFFF' : color === '#DC2626' ? '#DC2626' : '#111827'}
@@ -235,7 +235,7 @@ export default function ProjectArtwork({ artworkKey, className = '' }: { artwork
                   </text>
                   <text
                     x={x + 12}
-                    y={y + 46}
+                    y={y + 42}
                     fontFamily="monospace"
                     fontSize="12"
                     fill={color === '#0E9F6E' ? '#FFFFFF' : '#111827'}
@@ -245,19 +245,19 @@ export default function ProjectArtwork({ artworkKey, className = '' }: { artwork
                 </g>
               );
             })}
-            {/* Traction Metric Footer Card */}
-            <rect x="34" y="308" width="387" height="72" rx="6" fill="#FFFFFF" stroke="#E4E8EC" strokeWidth="1.2" />
-            <text x="54" y="336" fill="#8A93A2" fontFamily="monospace" fontSize="10" letterSpacing="1.5">
+            {/* Traction Metric Footer Card (kept comfortably above frosted caption pill) */}
+            <rect x="34" y="264" width="387" height="68" rx="6" fill="#FFFFFF" stroke="#E4E8EC" strokeWidth="1.2" />
+            <text x="54" y="290" fill="#8A93A2" fontFamily="monospace" fontSize="10" letterSpacing="1.5">
               CHEMICAL SAVED
             </text>
-            <text x="54" y="365" fill="#0E9F6E" fontFamily="monospace" fontSize="26">
+            <text x="54" y="318" fill="#0E9F6E" fontFamily="monospace" fontSize="25">
               -32.1%
             </text>
-            <line x1="210" y1="322" x2="210" y2="366" stroke="#E4E8EC" strokeWidth="1" />
-            <text x="232" y="336" fill="#8A93A2" fontFamily="monospace" fontSize="10" letterSpacing="1.5">
+            <line x1="210" y1="278" x2="210" y2="320" stroke="#E4E8EC" strokeWidth="1" />
+            <text x="232" y="290" fill="#8A93A2" fontFamily="monospace" fontSize="10" letterSpacing="1.5">
               MEAN EXG INDEX
             </text>
-            <text x="232" y="365" fill="#111827" fontFamily="monospace" fontSize="26">
+            <text x="232" y="318" fill="#111827" fontFamily="monospace" fontSize="25">
               0.74
             </text>
           </svg>
@@ -374,12 +374,12 @@ export default function ProjectArtwork({ artworkKey, className = '' }: { artwork
               </g>
             ))}
             {/* Engineering Title Block */}
-            <rect x="252" y="328" width="172" height="52" fill="#173A66" stroke="#9FC6FF" strokeWidth="1" />
-            <line x1="252" y1="354" x2="424" y2="354" stroke="#9FC6FF" strokeWidth="1" />
-            <text x="262" y="345" fill="#EAF3FF" fontFamily="monospace" fontSize="9">
+            <rect x="252" y="286" width="172" height="52" fill="#173A66" stroke="#9FC6FF" strokeWidth="1" />
+            <line x1="252" y1="312" x2="424" y2="312" stroke="#9FC6FF" strokeWidth="1" />
+            <text x="262" y="303" fill="#EAF3FF" fontFamily="monospace" fontSize="9">
               PROJECT: MESHWEAVER
             </text>
-            <text x="262" y="371" fill="#9FC6FF" fontFamily="monospace" fontSize="9">
+            <text x="262" y="329" fill="#9FC6FF" fontFamily="monospace" fontSize="9">
               0 MB BROKER · REV 2.0
             </text>
           </svg>
