@@ -385,5 +385,172 @@ export default function ProjectArtwork({ artworkKey, className = '' }: { artwork
           </svg>
         </div>
       );
+
+    case 'lumenwall':
+      return (
+        <div
+          className={`relative w-full h-full overflow-hidden ${className}`}
+          style={{
+            background:
+              'radial-gradient(circle at 26% 24%, rgba(56, 189, 248, 0.34), transparent 48%), radial-gradient(circle at 76% 62%, rgba(139, 92, 246, 0.38), transparent 52%), linear-gradient(155deg, #07090F 0%, #0D1324 58%, #07090F 100%)',
+          }}
+        >
+          <svg viewBox="0 0 455 455" className="w-full h-full" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs>
+              <linearGradient id="lwGlass" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stopColor="#38BDF8" stopOpacity="0.45" />
+                <stop offset="50%" stopColor="#8B5CF6" stopOpacity="0.32" />
+                <stop offset="100%" stopColor="#EC4899" stopOpacity="0.24" />
+              </linearGradient>
+              <linearGradient id="lwRim" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stopColor="#FFFFFF" stopOpacity="0.65" />
+                <stop offset="100%" stopColor="#38BDF8" stopOpacity="0.18" />
+              </linearGradient>
+            </defs>
+            {/* Header */}
+            <text x="34" y="48" fill="#38BDF8" fontFamily="monospace" fontSize="11" letterSpacing="2">
+              ● WEBGL2 · WIN32 WORKERW
+            </text>
+            {/* Layered refracting glass orbs */}
+            <circle cx="176" cy="186" r="88" fill="url(#lwGlass)" stroke="url(#lwRim)" strokeWidth="1.4" />
+            <circle cx="282" cy="164" r="64" fill="rgba(139,92,246,0.22)" stroke="rgba(255,255,255,0.28)" strokeWidth="1" />
+            {/* Smoked glass desktop preview frame */}
+            <rect x="44" y="96" width="367" height="202" rx="16" fill="rgba(15, 20, 34, 0.56)" stroke="rgba(255, 255, 255, 0.22)" strokeWidth="1.3" />
+            {/* Desktop icon column inside preview */}
+            {[0, 1, 2].map((row) => (
+              <g key={row}>
+                <rect x="64" y={118 + row * 48} width="24" height="24" rx="6" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.28)" />
+                <rect x="64" y={147 + row * 48} width="28" height="4" rx="2" fill="rgba(255,255,255,0.65)" />
+              </g>
+            ))}
+            {/* Floating glass clock widget */}
+            <rect x="148" y="138" width="160" height="72" rx="12" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.3)" />
+            <text x="228" y="182" textAnchor="middle" fill="#FFFFFF" fontFamily="Inter, sans-serif" fontSize="34" fontWeight="600">
+              10:42
+            </text>
+            <text x="228" y="199" textAnchor="middle" fill="#38BDF8" fontFamily="monospace" fontSize="9" letterSpacing="2">
+              LOOP SEAM · 0.000
+            </text>
+            {/* Bottom contrast bar safely above caption pill */}
+            <rect x="64" y="256" width="327" height="24" rx="12" fill="rgba(7,9,15,0.72)" stroke="rgba(255,255,255,0.16)" />
+            <circle cx="80" cy="268" r="4" fill="#38BDF8" />
+            <text x="92" y="272" fill="#E2E8F0" fontFamily="monospace" fontSize="9" letterSpacing="1.2">
+              WCAG 7.4:1 AAA · 60 FPS · AUTO-PAUSE
+            </text>
+          </svg>
+        </div>
+      );
+
+    case 'clauseshield':
+      return (
+        <div
+          className={`relative w-full h-full overflow-hidden ${className}`}
+          style={{ background: '#F7F8FA' }}
+        >
+          <svg viewBox="0 0 455 455" className="w-full h-full" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            {/* Institutional Term Sheet header */}
+            <text x="34" y="48" fill="#818A9C" fontFamily="IBM Plex Sans, sans-serif" fontSize="11" letterSpacing="2">
+              CUAD 14-CLASS · ZERO-UPLOAD PDF
+            </text>
+            {/* Soft navy summary band */}
+            <rect x="34" y="66" width="387" height="68" fill="#DCE4F2" stroke="#16315C" strokeWidth="1" />
+            <text x="52" y="96" fill="#0E1B33" fontFamily="Georgia, serif" fontSize="26" fontWeight="600">
+              74 / 100
+            </text>
+            <text x="52" y="116" fill="#16315C" fontFamily="IBM Plex Sans, sans-serif" fontSize="10" letterSpacing="1.5">
+              CONTRACT RISK SCORE · 3 CRITICAL
+            </text>
+            <rect x="298" y="84" width="106" height="28" fill="#16315C" />
+            <text x="351" y="102" textAnchor="middle" fill="#FFFFFF" fontFamily="IBM Plex Sans, sans-serif" fontSize="10" letterSpacing="1.2">
+              4 REDLINE DIFFS
+            </text>
+            {/* Ruled clause audit ledger (kept comfortably above caption pill) */}
+            {[
+              { y: 152, tag: 'CRITICAL', color: '#991B1B', bg: '#FEE2E2', title: 'Uncapped Liability §8.2' },
+              { y: 204, tag: 'HIGH', color: '#9A3412', bg: '#FFEDD5', title: 'Prior-IP Capture §5.1' },
+              { y: 256, tag: 'CLEAN', color: '#166534', bg: '#DCFCE7', title: 'Mutual Confidentiality §4' },
+            ].map((row) => (
+              <g key={row.title}>
+                <rect x="34" y={row.y} width="387" height="44" fill="#FFFFFF" stroke="#DDE2EA" strokeWidth="1" />
+                <rect x="48" y={row.y + 12} width="72" height="20" fill={row.bg} />
+                <text x="84" y={row.y + 26} textAnchor="middle" fill={row.color} fontFamily="monospace" fontSize="9" fontWeight="600">
+                  {row.tag}
+                </text>
+                <text x="134" y={row.y + 26} fill="#0E1B33" fontFamily="IBM Plex Sans, sans-serif" fontSize="12" fontWeight="500">
+                  {row.title}
+                </text>
+                <line x1="364" y1={row.y + 22} x2="404" y2={row.y + 22} stroke="#16315C" strokeWidth="2" />
+              </g>
+            ))}
+            <text x="34" y="324" fill="#818A9C" fontFamily="monospace" fontSize="9" letterSpacing="1.2">
+              DEONTIC ASYMMETRY · 3.2× VENDOR-FAVORED
+            </text>
+          </svg>
+        </div>
+      );
+
+    case 'evalforge':
+      return (
+        <div
+          className={`relative w-full h-full overflow-hidden ${className}`}
+          style={{ background: '#0B0B16' }}
+        >
+          <svg viewBox="0 0 455 455" className="w-full h-full" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs>
+              <linearGradient id="efAurora" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stopColor="#7C5CFF" />
+                <stop offset="52%" stopColor="#36E0D0" />
+                <stop offset="100%" stopColor="#FF7AC6" />
+              </linearGradient>
+            </defs>
+            {/* Header */}
+            <text x="34" y="48" fill="#36E0D0" fontFamily="monospace" fontSize="11" letterSpacing="2">
+              ● AURORA · RAG EVAL + ROUTER
+            </text>
+            {/* Lost-in-the-Middle U-Curve Panel */}
+            <rect x="34" y="66" width="387" height="148" rx="8" fill="#15152A" stroke="#2A2A45" strokeWidth="1.2" />
+            <text x="52" y="90" fill="#9CA3AF" fontFamily="monospace" fontSize="9" letterSpacing="1.6">
+              LOST-IN-THE-MIDDLE ATTENTION CURVE
+            </text>
+            <path
+              d="M 56 122 C 122 198, 332 198, 398 122"
+              fill="none"
+              stroke="url(#efAurora)"
+              strokeWidth="3.2"
+              strokeLinecap="round"
+            />
+            {/* Highlighted chunk dots */}
+            <circle cx="72" cy="134" r="5" fill="#36E0D0" />
+            <circle cx="228" cy="179" r="6" fill="#FF7AC6" stroke="#FFFFFF" strokeWidth="1.5" />
+            <circle cx="384" cy="134" r="5" fill="#7C5CFF" />
+            <text x="228" y="198" textAnchor="middle" fill="#FF7AC6" fontFamily="monospace" fontSize="9">
+              MIDDLE TROUGH RISK · REORDER EDGES-FIRST
+            </text>
+
+            {/* Bottom Dual Metric Cards (safely above caption pill) */}
+            <rect x="34" y="230" width="186" height="92" rx="8" fill="#15152A" stroke="#2A2A45" strokeWidth="1.2" />
+            <text x="52" y="254" fill="#9CA3AF" fontFamily="monospace" fontSize="9" letterSpacing="1.4">
+              FAITHFULNESS
+            </text>
+            <text x="52" y="294" fill="url(#efAurora)" fontFamily="monospace" fontSize="34" fontWeight="700">
+              91.4%
+            </text>
+            <text x="52" y="311" fill="#36E0D0" fontFamily="monospace" fontSize="9">
+              &lt;10ms ATOMIC CHECK
+            </text>
+
+            <rect x="235" y="230" width="186" height="92" rx="8" fill="#15152A" stroke="#2A2A45" strokeWidth="1.2" />
+            <text x="253" y="254" fill="#9CA3AF" fontFamily="monospace" fontSize="9" letterSpacing="1.4">
+              FRUGALGPT SAVE
+            </text>
+            <text x="253" y="294" fill="#FFFFFF" fontFamily="monospace" fontSize="34" fontWeight="700">
+              −68%
+            </text>
+            <text x="253" y="311" fill="#7C5CFF" fontFamily="monospace" fontSize="9">
+              PARETO ROUTE ACTIVE
+            </text>
+          </svg>
+        </div>
+      );
   }
 }

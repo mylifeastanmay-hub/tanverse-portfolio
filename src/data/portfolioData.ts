@@ -4,7 +4,10 @@ export type ProjectArtworkKey =
   | 'sentinel'
   | 'anantam'
   | 'resumefit'
-  | 'meshweaver';
+  | 'meshweaver'
+  | 'lumenwall'
+  | 'clauseshield'
+  | 'evalforge';
 
 export interface ProjectItem {
   id: string;
@@ -151,6 +154,60 @@ export const CURATED_PROJECTS: ProjectItem[] = [
     artworkKey: 'meshweaver',
     themeMode: 'dark',
     column: 'right',
+  },
+  {
+    id: 'lumenwall-studio',
+    num: '07',
+    name: 'LumenWall',
+    category: 'Live Video Wallpaper SaaS',
+    year: '2026',
+    summary: 'HD glassmorphism live video wallpaper studio and native Windows WorkerW desktop engine with zero-seam periodic shaders, WCAG icon contrast balancing, and battery-aware auto-pause.',
+    problem: 'Browsers are sandboxed from setting OS desktop wallpapers, while third-party live wallpaper apps drain laptop batteries, show jarring loop seams, and wash out desktop icon labels behind bright moving video.',
+    system: 'Backed by an 11-paper review (Video Textures, Eulerian Motion Fields, Text2Cinemagraph, Mobius, RAFT, LPIPS, DISTS, VMAF). Combines 6 real 60fps WebGL2 periodic shaders, user video/photo MSE loop optimizer, real-time WCAG 2.1 contrast scrim balancing, MediaRecorder HD export, and a native Python Win32 WorkerW engine with localhost companion bridge and HKCU startup persistence.',
+    impact: 'Freemium SaaS ($7/mo / ₹299/mo Pro) + 80/20 creator shader marketplace; verified by 13/13 frontend tests and 17/17 Win32 engine pytest checks.',
+    liveUrl: 'https://lumenwall-studio.vercel.app',
+    githubUrl: 'https://github.com/mylifeastanmay-hub/lumenwall-studio',
+    tech: ['WebGL2 GLSL', 'React 18', 'MediaRecorder', 'Python Win32 WorkerW', 'PowerShell', 'Pytest'],
+    metrics: ['11 Papers Reviewed', '60fps Zero-Seam WebGL2', 'Native Win32 WorkerW'],
+    artworkKey: 'lumenwall',
+    themeMode: 'dark',
+    column: 'left',
+  },
+  {
+    id: 'clauseshield-ai',
+    num: '08',
+    name: 'ClauseShield AI',
+    category: 'Legal AI Risk Engine',
+    year: '2026',
+    summary: 'Zero-upload PDF contract risk scanner with CUAD 14-class verbatim span citations, deontic obligation asymmetry scoring, and v1-vs-v2 redline diff risk detection.',
+    problem: 'General LLMs hallucinate legal citations, miss lopsided deontic obligations (shall vs sole discretion), and force teams to upload confidential agreements to opaque third-party clouds.',
+    system: 'Grounded in 11 peer-reviewed Legal NLP papers (CUAD, ContractNLI, CLAUDETTE, LEGAL-BERT, LexGLUE, LegalBench, MAUD, Large Legal Fictions, LEDGAR, ACORD, Defeasible Deontic Logic). Executes browser-native PDF.js extraction (1.23 MB bundled worker), 14-category risk scoring with exact offsets, balanced counter-clause redline playbook, LCS word-level v1-vs-v2 risk-delta diff, and printable/Markdown/JSON memos.',
+    impact: 'Direct B2B/Founder SaaS ($19/mo Solo, $79/seat Team) with zero server upload; 0 false positives on balanced mutual clauses verified across 8/8 unit tests.',
+    liveUrl: 'https://clauseshield-ai.vercel.app',
+    githubUrl: 'https://github.com/mylifeastanmay-hub/clauseshield-ai',
+    tech: ['TypeScript', 'PDF.js Worker', 'CUAD Taxonomy', 'Deontic NLP', 'LCS Redline Diff', 'Vitest'],
+    metrics: ['11 Papers Reviewed', 'Zero-Upload PDF Parse', '14-Class Verbatim Cite'],
+    artworkKey: 'clauseshield',
+    themeMode: 'light',
+    column: 'right',
+  },
+  {
+    id: 'evalforge-rag',
+    num: '09',
+    name: 'EvalForge',
+    category: 'LLM & RAG Eval SaaS',
+    year: '2026',
+    summary: 'Deterministic atomic claim hallucination auditor, Lost-in-the-Middle context-position heatmap, CI batch regression runner, and FrugalGPT cost-quality router.',
+    problem: 'LLM-as-a-Judge evaluation is slow, biased, and costly, while RAG pipelines fail silently on middle-of-context evidence and overpay by sending trivial queries to frontier models.',
+    system: 'Synthesized from 11 papers (RAGAS, FActScore, SelfCheckGPT, HaluEval, Lost in the Middle, ARES, AlignScore, MiniCheck, FrugalGPT, RouteLLM, LLM-as-a-Judge). Performs sub-10ms numeric/negation/entity claim verification with chunk citations, empirical U-curve attention plotting with Edges-First reordering, JSONL/CSV batch CI diffing with JUnit XML export, and Pareto routing across 6 model tiers plus optional session-only BYOK judge mode.',
+    impact: 'Developer SaaS & CI metering ($29/mo Pro, $199/mo Enterprise CI Gate); 13/13 unit tests passed including formula-injection-safe CSV & XML escaping.',
+    liveUrl: 'https://evalforge-rag.vercel.app',
+    githubUrl: 'https://github.com/mylifeastanmay-hub/evalforge-rag',
+    tech: ['React 18', 'TypeScript', 'Recharts', 'TF-IDF Grounding', 'JUnit CI XML', 'Vitest'],
+    metrics: ['11 Papers Reviewed', '<10ms Claim Grounding', 'FrugalGPT Cost Router'],
+    artworkKey: 'evalforge',
+    themeMode: 'dark',
+    column: 'left',
   },
 ];
 

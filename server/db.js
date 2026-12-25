@@ -146,6 +146,48 @@ const defaultProjects = [
     col1Img2: 'meshweaver',
     col2Img: 'meshweaver',
     display_order: 6
+  },
+  {
+    num: '07',
+    name: 'LumenWall',
+    category: 'Live Video Wallpaper SaaS',
+    url: 'https://lumenwall-studio.vercel.app',
+    github_url: 'https://github.com/mylifeastanmay-hub/lumenwall-studio',
+    description: 'HD glassmorphism live video wallpaper studio and native Windows WorkerW desktop engine with zero-seam periodic WebGL2 shaders, WCAG icon contrast balancing, MediaRecorder HD export, and battery/fullscreen auto-pause.',
+    tech: 'WebGL2 GLSL, React 18, MediaRecorder, Python Win32 WorkerW, PowerShell, Pytest',
+    metrics: '11 Papers Reviewed, 60fps Zero-Seam WebGL2, Native Win32 WorkerW',
+    col1Img1: 'lumenwall',
+    col1Img2: 'lumenwall',
+    col2Img: 'lumenwall',
+    display_order: 7
+  },
+  {
+    num: '08',
+    name: 'ClauseShield AI',
+    category: 'Legal AI Risk Engine',
+    url: 'https://clauseshield-ai.vercel.app',
+    github_url: 'https://github.com/mylifeastanmay-hub/clauseshield-ai',
+    description: 'Zero-upload PDF contract risk scanner with CUAD 14-class verbatim span citations, deontic obligation asymmetry scoring, balanced counter-clause redlines, and LCS v1-vs-v2 diff risk detection.',
+    tech: 'TypeScript, PDF.js Worker, CUAD Taxonomy, Deontic NLP, LCS Redline Diff, Vitest',
+    metrics: '11 Papers Reviewed, Zero-Upload PDF Parse, 14-Class Verbatim Cite',
+    col1Img1: 'clauseshield',
+    col1Img2: 'clauseshield',
+    col2Img: 'clauseshield',
+    display_order: 8
+  },
+  {
+    num: '09',
+    name: 'EvalForge',
+    category: 'LLM & RAG Eval SaaS',
+    url: 'https://evalforge-rag.vercel.app',
+    github_url: 'https://github.com/mylifeastanmay-hub/evalforge-rag',
+    description: 'Deterministic atomic claim hallucination auditor, Lost-in-the-Middle context-position heatmap with Edges-First reordering, CI batch JSONL/CSV diff runner with JUnit XML export, and FrugalGPT Pareto cost router.',
+    tech: 'React 18, TypeScript, Recharts, TF-IDF Grounding, JUnit CI XML, Vitest',
+    metrics: '11 Papers Reviewed, <10ms Claim Grounding, FrugalGPT Cost Router',
+    col1Img1: 'evalforge',
+    col1Img2: 'evalforge',
+    col2Img: 'evalforge',
+    display_order: 9
   }
 ];
 
@@ -549,7 +591,7 @@ async function setupMssqlTables() {
         .input('name', p.name)
         .input('cat', p.category)
         .input('url', p.url)
-        .input('github', p.github_url || p.url)
+        .input('github', p.github_url || '')
         .input('desc', p.description || '')
         .input('tech', p.tech || '')
         .input('metrics', p.metrics || '')
@@ -772,7 +814,7 @@ async function setupSqliteTables() {
                 ]);
               } else if (!existing[0].description) {
                 await run('UPDATE projects SET num = ?, category = ?, url = ?, github_url = ?, description = ?, tech = ?, metrics = ?, col1Img1 = ?, col1Img2 = ?, col2Img = ?, display_order = ? WHERE id = ?', [
-                  p.num, p.category, p.url, p.github_url || p.url, p.description || '', p.tech || '', p.metrics || '', p.col1Img1, p.col1Img2, p.col2Img, p.display_order, existing[0].id
+                  p.num, p.category, p.url, p.github_url || '', p.description || '', p.tech || '', p.metrics || '', p.col1Img1, p.col1Img2, p.col2Img, p.display_order, existing[0].id
                 ]);
               }
             }
