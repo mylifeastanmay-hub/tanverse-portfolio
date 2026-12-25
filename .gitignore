@@ -11,7 +11,7 @@ dist-admin/
 server/data/
 server/uploads/
 uploads/
-data/
+/data/
 
 # Environment Variables
 .env

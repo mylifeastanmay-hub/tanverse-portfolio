@@ -58,3 +58,11 @@ Personal portfolio web application featuring interactive UI, 3D elements, projec
 - [x] **Task 8.4**: Add 1-Click Meeting Booking Modal in Contact & HUD sections ('Schedule 15-Min Intro Call' via direct VIP channel drawer `src/components/BookingModal.tsx`).
 - [x] **Task 8.5**: Purge unused heavy dependencies (`gsap`, `@react-three/fiber`, `@react-three/drei`, `lucide-react`) and dead assets, reducing build times by 65%.
 - [x] **Task 8.6**: Build verification (`npm run build`), git commit, and Vercel live production deployment.
+
+### Phase 9: OFF+BRAND Complete Portfolio Redesign & Curated Production Showcase
+- [x] **Task 9.1**: Rebuild `tanverse-portfolio` in the **OFF+BRAND** warm-grey gallery design system (`#e5e4e0` canvas, `#f1f0ec` ivory panels, `#1d1d1d` ink, regular 400-weight uppercase grotesk typography, `560px` pearlescent orb with two 1px dashed orbital rings, rolling-label capsules, bounded `30.5px` colour declaration panel, and monumental closing invitation).
+- [x] **Task 9.2**: Remove Amazon ML Summer School and NPTEL / IIT certifications completely from UI, `server/db.js` defaults (plus SQLite cleanup), `index.html`, and `README.md`.
+- [x] **Task 9.3**: Curate Projects gallery strictly to **Tredmart** (live storefront `https://tredmart.com`, zero GitHub link / repo untouched) + **5 best GitHub projects** (`aegis-gateway`, `sentinel-swarm`, `anantam-agri-dashboard`, `ai-resume-builder`, `meshweaver`).
+- [x] **Task 9.4**: Remove dead dark-theme components (`VanteSection.tsx`, `ExperienceCardsCarousel.tsx`, `CyberCommandPalette.tsx`, `BookingModal.tsx`) and `three` manual chunk; verify `tsc -p tsconfig.app.json --noEmit` & `npm run build` (`index.js` down to 16.25 kB gzip).
+- [x] **Task 9.5**: Sync final verified live URLs from all 5 upgraded GitHub projects into `src/data/portfolioData.ts` & `server/db.js`.
+- [x] **Task 9.6**: Run CodeRabbit review (`coderabbit review --agent --uncommitted`), remediate major finding (scope certificate DELETE to `Amazon ML Summer School` / `Amazon Science` and `NPTEL` so future unrelated AWS certs are preserved), push to `origin master`, deploy to Vercel production, and verify HTTP 200 across all live URLs.

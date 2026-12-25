@@ -1,18 +1,17 @@
-import { defineConfig } from 'vite'
-import react from '@vitejs/plugin-react'
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
   build: {
-    chunkSizeWarningLimit: 1000,
+    chunkSizeWarningLimit: 800,
     rollupOptions: {
       output: {
         manualChunks: {
-          'vendor-three': ['three'],
           'vendor-react': ['react', 'react-dom'],
-          'vendor-motion': ['framer-motion']
-        }
-      }
-    }
-  }
-})
+          'vendor-motion': ['framer-motion'],
+        },
+      },
+    },
+  },
+});

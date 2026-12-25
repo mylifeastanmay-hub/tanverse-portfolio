@@ -65,143 +65,87 @@ const defaultSkills = [
 const defaultProjects = [
   {
     num: '01',
-    name: 'Sentinel Swarm PRO',
-    category: 'Edge AI / On-Device Security',
-    url: 'https://github.com/mylifeastanmay-hub/sentinel-swarm',
-    github_url: 'https://github.com/mylifeastanmay-hub/sentinel-swarm',
-    description: 'Zero-cloud on-device ExecuTorch INT8 anomaly detection sentinel with sub-3ms inference latency, multi-agent decentralized coordination, and zero cloud data egress.',
-    tech: 'ExecuTorch, PyTorch INT8, Edge AI, Python, Decentralized Swarm',
-    metrics: '<3ms Latency, 100% On-Device, INT8 Quantized, Zero Cloud Egress',
-    col1Img1: 'sentinelSwarmSub1',
-    col1Img2: 'sentinelSwarmSub2',
-    col2Img: 'sentinelSwarmHero',
+    name: 'Tredmart',
+    category: 'Live Commerce',
+    url: 'https://tredmart.com',
+    github_url: '',
+    description: 'Production electronics and appliances storefront featuring live inventory sync, curated studio product photography, and under-₹2,000 essentials catalog.',
+    tech: 'Next.js, Live Inventory, Operations Console, Responsive Commerce',
+    metrics: 'Live on tredmart.com, Verified Studio Catalog, Under-₹2,000 Essentials',
+    col1Img1: 'tredmart',
+    col1Img2: 'tredmart',
+    col2Img: 'tredmart',
     display_order: 1
   },
   {
     num: '02',
-    name: 'AI Precision Irrigation',
-    category: 'AI & IoT / Sustainable Agritech',
-    url: 'https://github.com/mylifeastanmay-hub/ai-precision-irrigation',
-    github_url: 'https://github.com/mylifeastanmay-hub/ai-precision-irrigation',
-    description: 'End-to-end sustainable smart irrigation platform combining a Hybrid Stacked ML soil moisture forecasting engine (LSTM + XGBoost + Random Forest) with Ant Colony Optimization (ACO) multi-zone scheduling, ESP32 MQTT telemetry, and multilingual farmer voice advisories.',
-    tech: 'FastAPI, PyTorch LSTM, XGBoost, Ant Colony Opt, ESP32 / MQTT, React 18',
-    metrics: '94.6% ML Accuracy, -32.1% Water Saved, -32.4% Pump Energy, R² = 0.961',
-    col1Img1: 'aiIrrigationSub1',
-    col1Img2: 'aiIrrigationSub2',
-    col2Img: 'aiIrrigationHero',
+    name: 'AegisGateway',
+    category: 'Zero-Trust LLM Proxy',
+    url: 'https://aegis-gateway-app.vercel.app',
+    github_url: 'https://github.com/mylifeastanmay-hub/aegis-gateway',
+    description: 'High-throughput FastAPI reverse proxy delivering reversible PII redaction (Luhn cards, Aadhaar, PAN, API secrets), prompt-injection defense, semantic caching, and circuit-breaker failover.',
+    tech: 'FastAPI, Redis, Docker, TypeScript, React, Pytest',
+    metrics: '<5ms Cache Hit, Luhn + Aadhaar Redaction, Auto Failover',
+    col1Img1: 'aegis',
+    col1Img2: 'aegis',
+    col2Img: 'aegis',
     display_order: 2
   },
   {
     num: '03',
-    name: 'VTON Antigravity',
-    category: 'Computer Vision / Chrome Extension',
-    url: 'https://github.com/mylifeastanmay-hub/vton-antigravity',
-    github_url: 'https://github.com/mylifeastanmay-hub/vton-antigravity',
-    description: 'Cross-site AI Virtual Try-On platform uniting a Manifest V3 Chrome Extension (universal DOM garment scraper & guided webcam studio) with an async FastAPI local CV warping & IDM-VTON cloud diffusion backend, split-view comparison slider, and wardrobe archive.',
-    tech: 'FastAPI, OpenCV / PIL, IDM-VTON Diffusion, Chrome MV3, React 18, TypeScript',
-    metrics: 'Universal DOM Scraper, Dual Local/Cloud VTON, Split-View Slider, MV3 Side-Drawer',
-    col1Img1: 'vtonSub1',
-    col1Img2: 'vtonSub2',
-    col2Img: 'vtonHero',
+    name: 'Sentinel Swarm',
+    category: 'On-Device Edge AI',
+    url: 'https://sentinel-swarm-app.vercel.app',
+    github_url: 'https://github.com/mylifeastanmay-hub/sentinel-swarm',
+    description: 'Zero-cloud bilingual scam and deepfake voice guardian running INT8 quantized ExecuTorch inference with Web Audio FFT spectral artifact inspection and zero data egress.',
+    tech: 'PyTorch ExecuTorch, INT8 Quantization, Web Audio FFT, FastAPI, TypeScript',
+    metrics: '2.84ms Inference, 155 KB Binary, 0 KB Cloud Egress',
+    col1Img1: 'sentinel',
+    col1Img2: 'sentinel',
+    col2Img: 'sentinel',
     display_order: 3
   },
   {
     num: '04',
-    name: 'AegisGateway',
-    category: 'Enterprise AI Security Proxy',
-    url: 'https://github.com/mylifeastanmay-hub/aegis-gateway',
-    github_url: 'https://github.com/mylifeastanmay-hub/aegis-gateway',
-    description: 'High-throughput reverse proxy protecting LLMs and AI endpoints with token-bucket rate limiting, prompt injection defenses, and sub-4ms P99 latency.',
-    tech: 'FastAPI, Redis, Docker, Python, Reverse Proxy, Security',
-    metrics: 'P99 <4ms, Token Bucket, Injection Defense, Docker Container',
-    col1Img1: 'aegisGatewaySub1',
-    col1Img2: 'aegisGatewaySub2',
-    col2Img: 'aegisGatewayHero',
+    name: 'Anantam Agri',
+    category: 'UAV Agritech Suite',
+    url: 'https://anantam-agri-dashboard.vercel.app',
+    github_url: 'https://github.com/mylifeastanmay-hub/anantam-agri-dashboard',
+    description: 'Precision agriculture console with interactive NDVI parcel telemetry, spray ROI modeling, and real client-side Canvas ExG/GRVI leaf health pathology analysis.',
+    tech: 'React 18, Recharts, Canvas ExG/GRVI, Tailwind CSS, Vite',
+    metrics: 'Live Pixel ExG/GRVI, 16-Sector NDVI Grid, Spray ROI Engine',
+    col1Img1: 'anantam',
+    col1Img2: 'anantam',
+    col2Img: 'anantam',
     display_order: 4
   },
   {
     num: '05',
-    name: 'Anantam Agri Dashboard',
-    category: 'Autonomous UAV & Agritech',
-    url: 'https://github.com/mylifeastanmay-hub/anantam-agri-dashboard',
-    github_url: 'https://github.com/mylifeastanmay-hub/anantam-agri-dashboard',
-    description: 'Fullstack agricultural operations suite with real-time autonomous drone flight path monitoring, live NDVI crop stress spatial mapping, and predictive disease incidence analytics.',
-    tech: 'React 18, Vite, Tailwind CSS, Recharts, UAV Telemetry, IoT',
-    metrics: 'Real-time Flight Telemetry, Spatial NDVI, Sub-second Charts, Interactive UI',
-    col1Img1: 'anantamAgriSub1',
-    col1Img2: 'anantamAgriSub2',
-    col2Img: 'anantamAgriHero',
+    name: 'ResumeFit AI',
+    category: 'ATS Career Engine',
+    url: 'https://resumefit-ats.vercel.app',
+    github_url: 'https://github.com/mylifeastanmay-hub/ai-resume-builder',
+    description: 'Client-side PDF.js resume analyzer, multi-factor n-gram/TF-IDF ATS scorer, interactive XYZ bullet rewriter, and print-ready single-column A4 resume builder.',
+    tech: 'TypeScript, PDF.js, NLP / TF-IDF, React 18, Python Serverless',
+    metrics: 'Client-Side PDF Parse, XYZ Bullet Rewriter, A4 ATS Export',
+    col1Img1: 'resumefit',
+    col1Img2: 'resumefit',
+    col2Img: 'resumefit',
     display_order: 5
   },
   {
     num: '06',
-    name: 'AI ATS Resume Analyzer',
-    category: 'NLP & Career Intelligence',
-    url: 'https://github.com/mylifeastanmay-hub/ai-resume-builder',
-    github_url: 'https://github.com/mylifeastanmay-hub/ai-resume-builder',
-    description: 'AI-powered resume parser and job-fitment engine providing candidate ATS match scoring, missing keyword detection, and customized recommendation generation.',
-    tech: 'Streamlit, Python, NLP, PDFPlumber, Scikit-Learn',
-    metrics: '94.2% ATS Scorer, Multi-format Parsing, Semantic Fitment, Instant PDF Reports',
-    col1Img1: 'aiResumeSub1',
-    col1Img2: 'aiResumeSub2',
-    col2Img: 'aiResumeHero',
-    display_order: 6
-  },
-  {
-    num: '07',
-    name: 'MeshWeaver P2P Mesh',
-    category: 'Distributed Systems & DHT',
-    url: 'https://github.com/mylifeastanmay-hub/meshweaver',
+    name: 'MeshWeaver',
+    category: 'P2P Kademlia Mesh',
+    url: 'https://meshweaver-dht.vercel.app',
     github_url: 'https://github.com/mylifeastanmay-hub/meshweaver',
-    description: 'Decentralized peer-to-peer compute network and task broker built on Kademlia DHT routing with fault-tolerant worker distribution and cryptographic task verification.',
-    tech: 'Python, Asyncio, Kademlia DHT, P2P Networking, Distributed Systems',
-    metrics: 'O(log N) Routing, Fault-Tolerant, Pure Python, Zero Single Point of Failure',
-    col1Img1: 'meshweaverSub1',
-    col1Img2: 'meshweaverSub2',
-    col2Img: 'meshweaverHero',
-    display_order: 7
-  },
-  {
-    num: '08',
-    name: 'FUTURE_PE_01 Prompt Engine',
-    category: 'GenAI & Cognitive Systems',
-    url: 'https://github.com/mylifeastanmay-hub/FUTURE_PE_01',
-    github_url: 'https://github.com/mylifeastanmay-hub/FUTURE_PE_01',
-    description: 'Production prompt engineering architecture with multi-persona cognitive frameworks, automated few-shot calibration, and strict Pydantic JSON validation schemas.',
-    tech: 'Prompt Engineering, GenAI, Few-Shot Calibration, JSON Schemas, LLM Agents',
-    metrics: '100% Validated JSON, Multi-Persona, Cognitive Trees, Automated Evaluation',
-    col1Img1: 'futurePeSub1',
-    col1Img2: 'futurePeSub2',
-    col2Img: 'futurePeHero',
-    display_order: 8
-  },
-  {
-    num: '09',
-    name: 'Grand Azure Enterprise',
-    category: 'Fullstack Flask & ORM',
-    url: 'https://github.com/mylifeastanmay-hub/grand-azure-hotel',
-    github_url: 'https://github.com/mylifeastanmay-hub/grand-azure-hotel',
-    description: 'Comprehensive hospitality enterprise suite with 3NF relational database architecture, SQLAlchemy query optimization, automated background task orchestration, and dynamic PDF invoice generation.',
-    tech: 'Flask 3.0, SQLAlchemy, MySQL, APScheduler, ReportLab',
-    metrics: '3NF Relational Schema, Zero Redundancy, Async Jobs, Dynamic Invoicing',
-    col1Img1: 'grandAzureSub1',
-    col1Img2: 'grandAzureSub2',
-    col2Img: 'grandAzureHero',
-    display_order: 9
-  },
-  {
-    num: '10',
-    name: 'Tanverse 3D Universe',
-    category: 'Creative WebGL & 3D Systems',
-    url: 'https://github.com/mylifeastanmay-hub/tanverse-portfolio',
-    github_url: 'https://github.com/mylifeastanmay-hub/tanverse-portfolio',
-    description: 'Immersive personal developer universe engineered with Three.js, React Three Fiber, Framer Motion spring physics, and a custom Web Audio synthesizer.',
-    tech: 'React 18, Three.js, React Three Fiber, Tailwind CSS, Web Audio API',
-    metrics: '60 FPS WebGL, Synthesizer Audio, Glassmorphism 3D, Vite Optimized',
-    col1Img1: 'portfolioSkillsMockup',
-    col1Img2: 'portfolioExperienceMockup',
-    col2Img: 'portfolioHeroMockup',
-    display_order: 10
+    description: 'Zero-dependency Python asyncio P2P task broker using 160-bit Kademlia XOR routing, HMAC-SHA256 task signing, and live gossip-driven edge load balancing.',
+    tech: 'Python Asyncio, Kademlia DHT, Gossip Protocol, HMAC-SHA256, Web Crypto',
+    metrics: '0 MB Broker RAM, 160-Bit XOR Routing, Self-Healing <3s',
+    col1Img1: 'meshweaver',
+    col1Img2: 'meshweaver',
+    col2Img: 'meshweaver',
+    display_order: 6
   }
 ];
 
@@ -286,17 +230,6 @@ const defaultCertificates = [
     deck_name: 'Google'
   },
   {
-    course: 'Amazon ML Summer School 2026',
-    issuer: 'Amazon Science',
-    platform: 'Amazon Science / ML Programs',
-    date: 'Jul 2026',
-    verify_url: 'https://amazon.science',
-    glow_color: '#FF9900',
-    logo_svg: `<svg viewBox="0 0 48 48" class="w-8 h-8" xmlns="http://www.w3.org/2000/svg"><path fill="#FF9900" d="M24 6C14.1 6 6 14.1 6 24s8.1 18 18 18 18-8.1 18-18S33.9 6 24 6zm10 24c-5 4-15 4-20 0 0 0 4 2 10 2s10-2 10-2z"/></svg>`,
-    display_order: 3,
-    deck_name: 'Amazon Science'
-  },
-  {
     course: 'Prompt Engineering & Cognitive Systems',
     issuer: 'Future Interns',
     platform: 'Future Interns (CIN: FIT/AUG26/PE3831)',
@@ -304,7 +237,7 @@ const defaultCertificates = [
     verify_url: 'https://github.com/mylifeastanmay-hub/FUTURE_PE_01',
     glow_color: '#8A2BE2',
     logo_svg: `<svg viewBox="0 0 48 48" class="w-8 h-8" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="8" width="32" height="32" rx="8" fill="rgba(138, 43, 226, 0.15)" stroke="#8A2BE2" stroke-width="2"/><text x="14" y="29" fill="#8A2BE2" font-size="14" font-weight="900" font-family="sans-serif">FI</text></svg>`,
-    display_order: 4,
+    display_order: 3,
     deck_name: 'Future Interns'
   },
   {
@@ -315,19 +248,8 @@ const defaultCertificates = [
     verify_url: 'https://github.com/mylifeastanmay-hub/anantam-agri-dashboard',
     glow_color: '#10B981',
     logo_svg: `<svg viewBox="0 0 48 48" class="w-8 h-8" xmlns="http://www.w3.org/2000/svg"><polygon points="24,8 40,38 8,38" fill="rgba(16, 185, 129, 0.2)" stroke="#10B981" stroke-width="2"/><text x="18" y="32" fill="#10B981" font-size="16" font-weight="bold">θ</text></svg>`,
-    display_order: 5,
+    display_order: 4,
     deck_name: 'ZeTheta / EduForge'
-  },
-  {
-    course: 'Python for Data Science (NPTEL Certification)',
-    issuer: 'NPTEL / IIT',
-    platform: 'NPTEL SWAYAM',
-    date: '2026',
-    verify_url: 'https://nptel.ac.in',
-    glow_color: '#F59E0B',
-    logo_svg: `<svg viewBox="0 0 48 48" class="w-8 h-8" xmlns="http://www.w3.org/2000/svg"><rect width="48" height="48" rx="10" fill="#1C1408" stroke="#F59E0B" stroke-width="2"/><circle cx="24" cy="24" r="11" fill="none" stroke="#F59E0B" stroke-width="2.2" stroke-dasharray="4 2"/><text x="24" y="28" fill="#F59E0B" font-size="10" font-weight="900" text-anchor="middle" font-family="monospace">IIT</text></svg>`,
-    display_order: 6,
-    deck_name: 'NPTEL / IIT'
   },
   {
     course: 'Introduction to Android Mobile Application Development',
@@ -337,7 +259,7 @@ const defaultCertificates = [
     verify_url: 'https://www.coursera.org/learn/introduction-to-android-mobile-application-development',
     glow_color: '#0668E1',
     logo_svg: `<svg viewBox="0 0 48 48" class="w-8 h-8" xmlns="http://www.w3.org/2000/svg"><rect width="48" height="48" rx="10" fill="#071324" stroke="#0668E1" stroke-width="2"/><path d="M12 29 C12 20, 18 17, 24 24 C30 31, 36 28, 36 19 C36 14, 31 14, 24 22 C17 30, 12 33, 12 29 Z" fill="none" stroke="#00F2FE" stroke-width="2.8" stroke-linecap="round"/></svg>`,
-    display_order: 7,
+    display_order: 5,
     deck_name: 'Meta'
   }
 ];
@@ -837,7 +759,7 @@ async function setupSqliteTables() {
             console.log('Seeding SQLite projects...');
             for (const p of defaultProjects) {
               await run('INSERT INTO projects (num, name, category, url, github_url, description, tech, metrics, col1Img1, col1Img2, col2Img, display_order) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)', [
-                p.num, p.name, p.category, p.url, p.github_url || p.url, p.description || '', p.tech || '', p.metrics || '', p.col1Img1, p.col1Img2, p.col2Img, p.display_order
+                p.num, p.name, p.category, p.url, p.github_url || '', p.description || '', p.tech || '', p.metrics || '', p.col1Img1, p.col1Img2, p.col2Img, p.display_order
               ]);
             }
           } else {
@@ -846,7 +768,7 @@ async function setupSqliteTables() {
               const existing = await query('SELECT id, description FROM projects WHERE name = ?', [p.name]);
               if (existing.length === 0) {
                 await run('INSERT INTO projects (num, name, category, url, github_url, description, tech, metrics, col1Img1, col1Img2, col2Img, display_order) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)', [
-                  p.num, p.name, p.category, p.url, p.github_url || p.url, p.description || '', p.tech || '', p.metrics || '', p.col1Img1, p.col1Img2, p.col2Img, p.display_order
+                  p.num, p.name, p.category, p.url, p.github_url || '', p.description || '', p.tech || '', p.metrics || '', p.col1Img1, p.col1Img2, p.col2Img, p.display_order
                 ]);
               } else if (!existing[0].description) {
                 await run('UPDATE projects SET num = ?, category = ?, url = ?, github_url = ?, description = ?, tech = ?, metrics = ?, col1Img1 = ?, col1Img2 = ?, col2Img = ?, display_order = ? WHERE id = ?', [
@@ -884,9 +806,11 @@ async function setupSqliteTables() {
               ]);
             }
           } else {
+            // Remove only the specifically excluded legacy certificates (preserve unrelated future AWS certs)
+            await run("DELETE FROM certificates WHERE course LIKE '%Amazon ML Summer School%' OR issuer LIKE '%Amazon Science%' OR issuer LIKE '%NPTEL%' OR course LIKE '%NPTEL%'");
             for (const c of defaultCertificates) {
               const existingCert = await query('SELECT id FROM certificates WHERE course = ?', [c.course]);
-              if (existingCert.length === 0 && (c.issuer === 'NPTEL / IIT' || c.issuer === 'Meta')) {
+              if (existingCert.length === 0 && c.issuer === 'Meta') {
                 await run('INSERT INTO certificates (course, issuer, platform, date, verify_url, glow_color, logo_svg, display_order, deck_name, pdf_url) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)', [
                   c.course, c.issuer, c.platform, c.date, c.verify_url, c.glow_color, c.logo_svg, c.display_order, c.deck_name || c.issuer, c.pdf_url || ''
                 ]);
@@ -1045,7 +969,7 @@ async function setupPostgresTables() {
     console.log('Seeding PostgreSQL projects...');
     for (const p of defaultProjects) {
       await run('INSERT INTO projects (num, name, category, url, github_url, description, tech, metrics, col1Img1, col1Img2, col2Img, display_order) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)', [
-        p.num, p.name, p.category, p.url, p.github_url || p.url, p.description || '', p.tech || '', p.metrics || '', p.col1Img1, p.col1Img2, p.col2Img, p.display_order
+        p.num, p.name, p.category, p.url, p.github_url || '', p.description || '', p.tech || '', p.metrics || '', p.col1Img1, p.col1Img2, p.col2Img, p.display_order
       ]);
     }
   }

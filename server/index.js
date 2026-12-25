@@ -85,7 +85,7 @@ app.get('/api/portfolio', async (req, res) => {
     // Parse project image object structure & array fields
     const parsedProjects = projects.map(p => ({
       ...p,
-      githubUrl: p.github_url || p.url,
+      githubUrl: p.github_url || '',
       description: p.description || '',
       tech: Array.isArray(p.tech)
         ? p.tech
@@ -584,7 +584,7 @@ app.post('/api/projects', authenticateToken, async (req, res) => {
   try {
     await run(
       'INSERT INTO projects (num, name, category, url, github_url, description, tech, metrics, col1Img1, col1Img2, col2Img, display_order) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
-      [num, name, category, url, github_url || url || '', description || '', techStr, metricsStr, col1Img1, col1Img2, col2Img, display_order || 99]
+      [num, name, category, url, github_url || '', description || '', techStr, metricsStr, col1Img1, col1Img2, col2Img, display_order || 99]
     );
     res.json({ success: true, message: 'Project successfully created.' });
   } catch (err) {
@@ -600,7 +600,7 @@ app.put('/api/projects/:id', authenticateToken, async (req, res) => {
   try {
     await run(
       'UPDATE projects SET num = ?, name = ?, category = ?, url = ?, github_url = ?, description = ?, tech = ?, metrics = ?, col1Img1 = ?, col1Img2 = ?, col2Img = ?, display_order = ? WHERE id = ?',
-      [num, name, category, url, github_url || url || '', description || '', techStr, metricsStr, col1Img1, col1Img2, col2Img, display_order, id]
+      [num, name, category, url, github_url || '', description || '', techStr, metricsStr, col1Img1, col1Img2, col2Img, display_order, id]
     );
     res.json({ success: true, message: 'Project successfully updated.' });
   } catch (err) {

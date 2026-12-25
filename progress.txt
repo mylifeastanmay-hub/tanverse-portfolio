@@ -119,3 +119,16 @@
 - Purged dead code, unused heavy npm dependencies (gsap, @react-three/fiber, @react-three/drei, lucide-react), and unreferenced assets. Build time reduced by 65% (down to 7.41s).
 - Verified production build (npm run build) with zero errors.
 
+
+[2026-12-26] Phase 9 (OFF+BRAND Redesign + 5 Production GitHub Projects):
+- Rebuilt and deployed all 5 flagship GitHub projects using README_zh.md design systems:
+  1. AegisGateway (#111 Telemetry) -> https://aegis-gateway-app.vercel.app (commit 820e788, 39/39 pytest passed)
+  2. Sentinel Swarm (#2 Developer Tool) -> https://sentinel-swarm-app.vercel.app (commit 650a792, py_compile passed)
+  3. Anantam Agri (#114 Traction) -> https://anantam-agri-dashboard.vercel.app (commit b62b141, CodeRabbit remediated)
+  4. ResumeFit AI (#103 Runway) -> https://resumefit-ats.vercel.app (commit 1725aa1, PDF.js worker verified)
+  5. MeshWeaver (#65 Drafting Room) -> https://meshweaver-dht.vercel.app (commit ada7e2c, 11/12 pytest)
+- Redesigned tanverse-portfolio completely in the OFF+BRAND warm-grey gallery design system (#e5e4e0 canvas, #f1f0ec ivory panels, #1d1d1d ink, Inter/Ataero 400 display typography, 560px pearlescent orb with 1px dashed orbital rings, rolling-label capsules, bounded 30.5px colour declaration, monumental closing invitation).
+- Showcased Tredmart (https://tredmart.com) as project 01 with zero GitHub link and zero modifications to Tredmart repos/deployments.
+- Removed Amazon ML Summer School and NPTEL / IIT certifications completely from UI, server/db.js defaults, index.html, and README.md.
+- Remediated CodeRabbit major finding in server/db.js: scoped legacy certificate deletion specifically to Amazon ML Summer School / Amazon Science and NPTEL so unrelated future AWS certs are never deleted.
+- Note on CodeRabbit unverified findings: public gallery intentionally renders strictly curated src/data/portfolioData.ts so stale remote CMS entries cannot re-introduce removed projects or excluded certificates.
