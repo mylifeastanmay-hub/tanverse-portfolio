@@ -79,3 +79,9 @@ Personal portfolio web application featuring interactive UI, 3D elements, projec
 - [x] **Task 11.2**: Add custom `1:1` (`455×455`) SVG artwork frames for `lumenwall` (`#39 Dark Glassmorphism`), `clauseshield` (`#112 Term Sheet`), and `evalforge` (`#46 Aurora`) in `src/components/ProjectArtwork.tsx` with clear caption-pill clearance (`y <= 325`).
 - [x] **Task 11.3**: Update `src/App.tsx` counts (`09` Selected Work, `9 Curated Systems · 33 Papers Cited`, footer live links) and `README.md`.
 - [x] **Task 11.4**: Verify zero forbidden references (`Amazon ML`, `NPTEL`, `IIT`), verify `tsc` + `vite build` + `node --check server/db.js`, run CodeRabbit review (or manual audit if rate-limited), push to `origin master`, deploy `vercel --prod --yes`, and verify HTTP 200 across all live apps.
+
+### Phase 12: Complete Removal of ClauseShield AI and EvalForge
+- [x] **Task 12.1**: Delete `clauseshield-ai` and `evalforge-rag` from GitHub (`mylifeastanmay-hub`), Vercel (`mylifeastanmay-5253s-projects`), and local device (`scratch/`).
+- [x] **Task 12.2**: Remove `ClauseShield AI` and `EvalForge` from `src/data/portfolioData.ts`, `src/components/ProjectArtwork.tsx`, `src/App.tsx` (back to `07` Selected Work, keeping `07 LumenWall` & fixing footer link index), `server/db.js` (plus SQLite/MSSQL/PostgreSQL cleanup), and `README.md`.
+- [x] **Task 12.3**: Verify 0 matches for `clauseshield|evalforge` and `Amazon ML|NPTEL|SWAYAM|IIT`, verify `node --check`, `tsc`, `npm run build`, run CodeRabbit review (0 critical/major; 1 minor remediated across MSSQL/Postgres), commit & push to `origin master`, and redeploy `tanverse-portfolio`.
+- [x] **Task 12.4**: Empirically verify local paths removed, GitHub repos removed, Vercel projects removed, HTTP 404 on deleted URLs, and HTTP 200 on `lumenwall-studio` and both `tanverse-portfolio` live URLs.

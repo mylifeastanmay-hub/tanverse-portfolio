@@ -205,14 +205,14 @@ export default function App() {
               <div className="flex flex-col items-start gap-[8px]">
                 <span className="ob-eyebrow text-[#1d1d1d] flex items-start gap-1.5">
                   Selected Work
-                  <sup className="ob-micro text-[#1d1d1d]/65 mt-0.5">09</sup>
+                  <sup className="ob-micro text-[#1d1d1d]/65 mt-0.5">07</sup>
                 </span>
                 <OutlineLabel>Curated Production</OutlineLabel>
               </div>
 
               <div className="ob-glass rounded-[9.5px] p-5 max-w-[320px] w-full">
                 <p className="ob-body-tracked text-[#1d1d1d]/85">
-                  Nine production systems chosen for real-world market utility: live commerce alongside eight flagship GitHub builds — including three research-backed direct-revenue platforms.
+                  Seven production systems chosen for real-world market utility: live commerce alongside six flagship GitHub builds — including a research-backed live video wallpaper platform.
                 </p>
                 <div className="pt-4">
                   <SmallCapsule label="GitHub Index" href={CONTACT_DETAILS.githubUrl} external />
@@ -441,7 +441,7 @@ export default function App() {
               </p>
               <div className="relative z-10 flex flex-wrap items-center justify-between gap-4">
                 <span className="ob-glass-canvas rounded-[95.2px] px-3.5 py-1.5 ob-micro text-[#1d1d1d]/80">
-                  9 Curated Systems · 33 Papers Cited · Open To Work
+                  7 Curated Systems · Zero Filler · Open To Work
                 </span>
                 <PlusMark light={false} size={26} />
               </div>
@@ -492,7 +492,7 @@ export default function App() {
                 <span className="ob-micro text-[#1d1d1d]/55">Live</span>
                 <ArrowTextLink label="Tredmart" href="https://tredmart.com" external />
                 <ArrowTextLink label="LumenWall" href={CURATED_PROJECTS[6].liveUrl} external />
-                <ArrowTextLink label="ClauseShield" href={CURATED_PROJECTS[7].liveUrl} external />
+                <ArrowTextLink label="Aegis" href={CURATED_PROJECTS[1].liveUrl} external />
               </div>
 
               {/* Col 3: Connect */}

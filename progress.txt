@@ -149,3 +149,12 @@
 - Fixed remaining p.github_url || p.url fallbacks in server/db.js -> p.github_url || '' so Tredmart never receives a GitHub URL.
 - Verified 0 matches for Amazon ML / NPTEL / SWAYAM / IIT, node --check server/db.js exit 0, tsc -p tsconfig.app.json --noEmit exit 0, npm run build exit 0 (5.90s).
 - CodeRabbit CLI: hit free-tier 3/3 rate limit (waitTime: 8m41s). Manual audit verified: zero XSS sinks, zero unescaped dynamic HTML, unique SVG gradient IDs per artwork tile, caption-pill clearance (y <= 325), Tredmart completely isolated with no githubUrl.
+
+[2026-12-26] Phase 12 (Complete Removal of ClauseShield AI and EvalForge):
+- Deleted GitHub repos mylifeastanmay-hub/clauseshield-ai and mylifeastanmay-hub/evalforge-rag (exit 0).
+- Removed Vercel projects clauseshield-ai and evalforge-rag (HTTP 404 confirmed on both).
+- Deleted local folders C:\Users\mylif\.gemini\antigravity\scratch\clauseshield-ai and evalforge-rag (verified no leftovers in scratch, Desktop, Documents, Downloads).
+- Removed both projects from src/data/portfolioData.ts, src/components/ProjectArtwork.tsx, src/App.tsx (back to 07 Selected Work; footer Live links updated to Tredmart/LumenWall/Aegis), server/db.js, and README.md.
+- Kept 07 LumenWall (lumenwall-studio.vercel.app), 01 Tredmart (no GitHub link), and 02-06 intact.
+- Verified node --check server/db.js (exit 0), tsc -p tsconfig.app.json --noEmit (exit 0), npm run build (exit 0, index.js 18.93 kB gzip).
+- CodeRabbit CLI review completed: 0 critical, 0 major, 1 minor (add equivalent DELETE cleanup for MSSQL and PostgreSQL non-empty projects branches) — remediated in server/db.js; 1 unverified finding on ProjectArtworkKey refuted by removed switch cases + clean tsc.

@@ -160,34 +160,6 @@ const defaultProjects = [
     col1Img2: 'lumenwall',
     col2Img: 'lumenwall',
     display_order: 7
-  },
-  {
-    num: '08',
-    name: 'ClauseShield AI',
-    category: 'Legal AI Risk Engine',
-    url: 'https://clauseshield-ai.vercel.app',
-    github_url: 'https://github.com/mylifeastanmay-hub/clauseshield-ai',
-    description: 'Zero-upload PDF contract risk scanner with CUAD 14-class verbatim span citations, deontic obligation asymmetry scoring, balanced counter-clause redlines, and LCS v1-vs-v2 diff risk detection.',
-    tech: 'TypeScript, PDF.js Worker, CUAD Taxonomy, Deontic NLP, LCS Redline Diff, Vitest',
-    metrics: '11 Papers Reviewed, Zero-Upload PDF Parse, 14-Class Verbatim Cite',
-    col1Img1: 'clauseshield',
-    col1Img2: 'clauseshield',
-    col2Img: 'clauseshield',
-    display_order: 8
-  },
-  {
-    num: '09',
-    name: 'EvalForge',
-    category: 'LLM & RAG Eval SaaS',
-    url: 'https://evalforge-rag.vercel.app',
-    github_url: 'https://github.com/mylifeastanmay-hub/evalforge-rag',
-    description: 'Deterministic atomic claim hallucination auditor, Lost-in-the-Middle context-position heatmap with Edges-First reordering, CI batch JSONL/CSV diff runner with JUnit XML export, and FrugalGPT Pareto cost router.',
-    tech: 'React 18, TypeScript, Recharts, TF-IDF Grounding, JUnit CI XML, Vitest',
-    metrics: '11 Papers Reviewed, <10ms Claim Grounding, FrugalGPT Cost Router',
-    col1Img1: 'evalforge',
-    col1Img2: 'evalforge',
-    col2Img: 'evalforge',
-    display_order: 9
   }
 ];
 
@@ -601,6 +573,9 @@ async function setupMssqlTables() {
         .input('order', p.display_order)
         .query('INSERT INTO projects (num, name, category, url, github_url, description, tech, metrics, col1Img1, col1Img2, col2Img, display_order) VALUES (@num, @name, @cat, @url, @github, @desc, @tech, @metrics, @img1, @img2, @img3, @order)');
     }
+  } else {
+    // Remove deleted projects on existing SQL Server DBs
+    await mssqlPool.request().query("DELETE FROM projects WHERE name IN ('ClauseShield AI', 'EvalForge')");
   }
 
   const expCheck = await mssqlPool.request().query('SELECT COUNT(*) as count FROM experiences');
@@ -805,6 +780,8 @@ async function setupSqliteTables() {
               ]);
             }
           } else {
+            // Remove deleted projects on existing SQLite DBs
+            await run("DELETE FROM projects WHERE name IN ('ClauseShield AI', 'EvalForge')");
             // Backfill missing projects & descriptions on existing SQLite DBs
             for (const p of defaultProjects) {
               const existing = await query('SELECT id, description FROM projects WHERE name = ?', [p.name]);
@@ -1014,6 +991,9 @@ async function setupPostgresTables() {
         p.num, p.name, p.category, p.url, p.github_url || '', p.description || '', p.tech || '', p.metrics || '', p.col1Img1, p.col1Img2, p.col2Img, p.display_order
       ]);
     }
+  } else {
+    // Remove deleted projects on existing PostgreSQL DBs
+    await run("DELETE FROM projects WHERE name IN ('ClauseShield AI', 'EvalForge')");
   }
 
   const expCheck = await query('SELECT COUNT(*) as count FROM experiences');

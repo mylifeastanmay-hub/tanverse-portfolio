@@ -20,9 +20,9 @@ Personal portfolio of **Tanmay Atul Dhoot** (B.Tech Artificial Intelligence & Ma
 
 ---
 
-## Selected Work (09 Curated Production Systems)
+## Selected Work (07 Curated Production Systems)
 
-Only production-ready, real-world systems — **Tredmart** (live commercial storefront, showcased without source repository links) plus **8 flagship engineering projects** on GitHub, including **3 research-backed direct-revenue platforms (33 papers reviewed)**:
+Only production-ready, real-world systems — **Tredmart** (live commercial storefront, showcased without source repository links) plus **6 flagship engineering projects** on GitHub, including **LumenWall** (research-backed live video wallpaper SaaS, 11 papers reviewed):
 
 | # | Project | Category | Live App | Source |
 | :--- | :--- | :--- | :--- | :--- |
@@ -33,8 +33,6 @@ Only production-ready, real-world systems — **Tredmart** (live commercial stor
 | `05` | **ResumeFit AI** | ATS Career Engine | [resumefit-ats.vercel.app](https://resumefit-ats.vercel.app) | [GitHub](https://github.com/mylifeastanmay-hub/ai-resume-builder) |
 | `06` | **MeshWeaver** | P2P Kademlia Mesh | [meshweaver-dht.vercel.app](https://meshweaver-dht.vercel.app) | [GitHub](https://github.com/mylifeastanmay-hub/meshweaver) |
 | `07` | **LumenWall** | Live Video Wallpaper SaaS | [lumenwall-studio.vercel.app](https://lumenwall-studio.vercel.app) | [GitHub](https://github.com/mylifeastanmay-hub/lumenwall-studio) |
-| `08` | **ClauseShield AI** | Legal AI Risk Engine | [clauseshield-ai.vercel.app](https://clauseshield-ai.vercel.app) | [GitHub](https://github.com/mylifeastanmay-hub/clauseshield-ai) |
-| `09` | **EvalForge** | LLM & RAG Eval SaaS | [evalforge-rag.vercel.app](https://evalforge-rag.vercel.app) | [GitHub](https://github.com/mylifeastanmay-hub/evalforge-rag) |
 
 ---
 
