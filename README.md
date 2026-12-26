@@ -22,7 +22,7 @@ Personal portfolio of **Tanmay Atul Dhoot** (B.Tech Artificial Intelligence & Ma
 
 ## Selected Work (07 Curated Production Systems)
 
-Only production-ready, real-world systems — **Tredmart** (live commercial storefront, showcased without source repository links) plus **6 flagship engineering projects** on GitHub, including **LumenWall** (research-backed live video wallpaper SaaS, 11 papers reviewed):
+Only production-ready, real-world systems — **Tredmart** (live commercial storefront, showcased without source repository links) plus **6 flagship engineering projects** on GitHub, including **LumenWall v3.0** (dual-layer Windows OS wallpaper engine & standalone desktop app, 35 papers reviewed):
 
 | # | Project | Category | Live App | Source |
 | :--- | :--- | :--- | :--- | :--- |
